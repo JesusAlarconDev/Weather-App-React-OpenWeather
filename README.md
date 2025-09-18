@@ -4,7 +4,7 @@ Aplicación del clima con React y OpenWeather que muestra el clima actual con gr
 
 ## 🌐 Demo en Vivo
 
-**Próximamente en Vercel**
+**¡Prueba la aplicación aquí!** 👉 [Ver Demo](https://weather-app-react-open-weather.vercel.app/)
 
 ## 🚀 Características
 
