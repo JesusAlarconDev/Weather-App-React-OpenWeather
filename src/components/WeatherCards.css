@@ -1,0 +1,283 @@
+
+/* Tarjetas de Información */
+.weather-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .weather-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+.weather-info-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.8) 0%, rgba(49, 46, 129, 0.8) 100%);
+  border: 1px solid rgba(29, 78, 216, 0.5);
+  backdrop-filter: blur(8px);
+  padding: 1rem;
+}
+
+@media (min-width: 768px) {
+  .weather-info-card {
+    border-radius: 1rem;
+    padding: 1.5rem;
+  }
+}
+
+.weather-info-card-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.1;
+}
+
+.weather-info-card-bg img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.weather-info-card-content {
+  position: relative;
+  z-index: 10;
+}
+
+.weather-info-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.weather-info-card-icon {
+  height: 1.25rem;
+  width: 1.25rem;
+  color: var(--blue-300);
+}
+
+@media (min-width: 768px) {
+  .weather-info-card-icon {
+    height: 1.5rem;
+    width: 1.5rem;
+  }
+}
+
+.weather-info-card-title {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .weather-info-card-title {
+    font-size: 1rem;
+  }
+}
+  
+/* Contenido específico de tarjetas */
+.sun-times {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sun-time {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sun-time-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sun-time-label svg {
+  height: 1rem;
+  width: 1rem;
+}
+
+@media (min-width: 768px) {
+  .sun-time-label svg {
+    height: 1.25rem;
+    width: 1.25rem;
+  }
+}
+
+.sun-time-label svg.sunrise, .sunrise { color: var(--orange-400); }
+.sun-time-label svg.sunset, .sunset { color: var(--red-400); }
+
+.sun-time-label-text {
+  color: var(--blue-200);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .sun-time-label-text {
+    font-size: 1rem;
+  }
+}
+
+.sun-time-value {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .sun-time-value {
+    font-size: 1rem;
+  }
+}
+
+/* Calidad del aire */
+.air-quality {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.air-quality-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.air-quality-label {
+  color: var(--blue-200);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .air-quality-label {
+    font-size: 1rem;
+  }
+}
+
+.air-quality-value {
+  color: var(--green-400);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .air-quality-value {
+    font-size: 1rem;
+  }
+}
+
+.air-quality-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.air-quality-detail {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .air-quality-detail {
+    font-size: 0.875rem;
+  }
+}
+
+.air-quality-detail-label {
+  color: var(--blue-300);
+}
+
+.air-quality-detail-value {
+  color: var(--white);
+}
+
+/* Nubosidad */
+.cloudiness {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cloudiness-main {
+  text-align: center;
+}
+
+.cloudiness-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--blue-400);
+  margin-bottom: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .cloudiness-value {
+    font-size: 1.875rem;
+  }
+}
+
+.cloudiness-level {
+  color: var(--blue-300);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .cloudiness-level {
+    font-size: 1rem;
+  }
+}
+
+.cloudiness-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cloudiness-advice {
+  color: var(--blue-200);
+  font-size: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .cloudiness-advice {
+    font-size: 0.875rem;
+  }
+}
+
+.cloudiness-bar {
+  background: linear-gradient(90deg, var(--blue-600) 0%, var(--blue-400) 25%, var(--blue-300) 50%, rgba(255, 255, 255, 0.3) 100%);
+  height: 0.5rem;
+  border-radius: 9999px;
+  position: relative;
+}
+
+.cloudiness-indicator {
+  height: 100%;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.4) 100%);
+  position: relative;
+  border-radius: 9999px;
+  transition: width 0.3s ease;
+}
+
+.cloudiness-pointer {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  background: var(--white);
+  border: 2px solid var(--blue-400);
+  border-radius: 50%;
+  transform: translate(50%, -50%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}

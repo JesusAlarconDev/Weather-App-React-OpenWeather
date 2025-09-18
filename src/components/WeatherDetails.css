@@ -1,0 +1,100 @@
+
+/* Detalles del Clima */
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .weather-details {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+}
+
+.weather-detail-card {
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.8) 0%, rgba(49, 46, 129, 0.8) 100%);
+  border: 1px solid rgba(29, 78, 216, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .weather-detail-card {
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+  }
+}
+
+.weather-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .weather-detail-content {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+  }
+}
+
+.weather-detail-icon {
+  height: 1.5rem;
+  width: 1.5rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .weather-detail-icon {
+    margin: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .weather-detail-icon {
+    height: 2rem;
+    width: 2rem;
+  }
+}
+
+.weather-detail-icon.cyan { color: var(--cyan-400); }
+.weather-detail-icon.blue { color: var(--blue-400); }
+.weather-detail-icon.indigo { color: #a78bfa; }
+.weather-detail-icon.purple { color: var(--purple-400); }
+
+.weather-detail-info {
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .weather-detail-info {
+    text-align: left;
+  }
+}
+
+.weather-detail-label {
+  color: var(--blue-200);
+  font-size: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .weather-detail-label {
+    font-size: 0.875rem;
+  }
+}
+
+.weather-detail-value {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .weather-detail-value {
+    font-size: 1.125rem;
+  }
+}
